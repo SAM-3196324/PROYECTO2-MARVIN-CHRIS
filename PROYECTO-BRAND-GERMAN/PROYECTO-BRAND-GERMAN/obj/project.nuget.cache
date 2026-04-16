@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "NihCw8idXUE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Alvaro Rivas\\Desktop\\PROYECTO-BRAND-GERMAN\\PROYECTO-BRAND-GERMAN\\PROYECTO-BRAND-GERMAN.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alvaro Rivas\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\Alvaro Rivas\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

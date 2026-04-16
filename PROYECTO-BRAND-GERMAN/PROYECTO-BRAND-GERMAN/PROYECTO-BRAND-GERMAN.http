@@ -1,0 +1,6 @@
+@PROYECTO_BRAND_GERMAN_HostAddress = http://localhost:5106
+
+GET {{PROYECTO_BRAND_GERMAN_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

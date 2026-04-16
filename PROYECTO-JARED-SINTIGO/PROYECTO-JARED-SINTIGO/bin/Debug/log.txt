@@ -1,0 +1,15 @@
+13/04/2026 9:29:17: ERROR: Nombre inválido. Total errores: 1
+13/04/2026 9:29:17: ERROR: Nombre inválido. Total errores: 2
+13/04/2026 9:29:17: USUARIO GUARDADO: Juan Pérez
+13/04/2026 9:29:19: USUARIO GUARDADO: jaaja
+13/04/2026 9:29:23: ERROR: Nombre inválido. Total errores: 3
+13/04/2026 9:29:23: ERROR: Nombre inválido. Total errores: 4
+13/04/2026 9:29:23: USUARIO GUARDADO: Juan Pérez
+13/04/2026 9:30:18: ERROR: Nombre inválido. Total errores: 1
+13/04/2026 9:30:28: USUARIO GUARDADO: Ale
+13/04/2026 9:30:36: ERROR: Nombre inválido. Total errores: 2
+13/04/2026 9:30:36: ERROR: Nombre inválido. Total errores: 3
+13/04/2026 9:30:36: USUARIO GUARDADO: Juan Pérez
+13/04/2026 9:31:33: ERROR: Nombre inválido. Total errores: 1
+13/04/2026 9:31:44: ERROR: Nombre inválido. Total errores: 2
+13/04/2026 9:31:48: ERROR: Nombre inválido. Total errores: 3
